@@ -1,0 +1,7 @@
+datasets/
+checkpoints_train/
+
+../.venv/
+venv/
+__pycache__/
+*.pyc
